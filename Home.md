@@ -6,7 +6,14 @@ Welcome to the Project-CNC-1 wiki!
 - Fräsen
 - Ausschalten
 - Nachbereiten
-- ...
+<br><br>
+
+- Hilfreiche Kurzerklärungen von Christian Knüll, dem Erfinder von Estlcam
+  - [ESTLCam Craskurs](https://www.youtube.com/watch?v=od0ZFGGbvX8)
+  - [Manuelle Konturenerkennung](https://www.youtube.com/watch?v=1x3rO7cl8eM)
+  - [Die Hilfefunktionen](https://www.youtube.com/watch?v=3ujPAEB8xeg)
+  - [Punktsammelfunktionen / Automatik / Schnittpunkte und Kreismittelpunkte...](https://www.youtube.com/watch?v=O0xtEga1tz8)
+  - [Auswählen, Gruppieren und Sperren](https://www.youtube.com/watch?v=wan1u1ivtWE)
 <br><br>
 <img src="https://user-images.githubusercontent.com/42463588/234566834-9059488f-83a8-40d6-8d39-b1c80fd6d11a.jpg" width="500px">
 <br>
