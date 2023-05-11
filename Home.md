@@ -1,6 +1,6 @@
 Welcome to the Project-CNC-1 wiki!
 
-- [Vorbereitung](/wiki/Vorbereitung)
+- [Vorbereitung](https://github.com/makerspace-wi/Project-CNC-1/wiki/Vorbereitung)
 - Einschalten (Hinweis zu Warmlaufen nicht vergessen)
 - Einrichten
 - Fräsen
