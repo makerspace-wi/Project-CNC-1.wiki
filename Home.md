@@ -15,7 +15,7 @@ Welcome to the Project-CNC-1 wiki!
   - [Punktsammelfunktionen / Automatik / Schnittpunkte und Kreismittelpunkte...](https://www.youtube.com/watch?v=O0xtEga1tz8)
   - [Auswählen, Gruppieren und Sperren](https://www.youtube.com/watch?v=wan1u1ivtWE)
 <br><br>
-<img src="https://user-images.githubusercontent.com/42463588/234566834-9059488f-83a8-40d6-8d39-b1c80fd6d11a.jpg" width="500px">
+
 <br>
 <img src="https://user-images.githubusercontent.com/42463588/234566657-79472ddc-3e9c-4e9c-8ab5-69c81d0d5b22.jpg" width="500px">
 <br>
