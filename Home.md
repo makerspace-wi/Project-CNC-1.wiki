@@ -14,6 +14,7 @@ Welcome to the Project-CNC-1 wiki!
   - [Die Hilfefunktionen](https://www.youtube.com/watch?v=3ujPAEB8xeg)
   - [Punktsammelfunktionen / Automatik / Schnittpunkte und Kreismittelpunkte...](https://www.youtube.com/watch?v=O0xtEga1tz8)
   - [Auswählen, Gruppieren und Sperren](https://www.youtube.com/watch?v=wan1u1ivtWE)
+  - [Werkzeugliste, Listenanscht](https://www.youtube.com/watch?v=hAuFUJFVQ4M)
 <br><br>
 
 <br>
