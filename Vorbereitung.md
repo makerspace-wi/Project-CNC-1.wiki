@@ -1,1 +1,3 @@
 Text ......
+* Kühlwasserstand prüfen!
+* Opferplatte zum unterlegen bereit halten
