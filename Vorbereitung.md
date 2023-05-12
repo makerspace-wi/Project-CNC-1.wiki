@@ -1,3 +1,3 @@
 Text ......
-* Kühlwasserstand prüfen!
-* Opferplatte zum unterlegen bereit halten. Die Opferplatte soll verhindern, dass in die Spann-/Grundfläche gefräst wird. Geeignetes Material sind z.B. xxxxxx oder yyyy
+* Kühlwasserstand prüfen - evtl. destilliertes Wasser nachfüllen!
+* Opferplatte als Unterlage bereit halten. Die Opferplatte soll verhindern, dass in die Spann-/Grundfläche gefräst wird, wohl aber das Werkstück 'durchgefräst' wird. <br>Geeignetes Material sind z.B. MDF-Platten
