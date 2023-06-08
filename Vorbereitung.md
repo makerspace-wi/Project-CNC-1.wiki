@@ -3,8 +3,8 @@
 
 * Kühlwasserstand prüfen - evtl. destilliertes Wasser nachfüllen! Vorratsbehälter und handlicher Meßbecher stehen unten rechts von der Fräse vor der Absauge.
 * Opferplatte als Unterlage bereit halten. Die Opferplatte soll verhindern, dass in die Spann-/Grundfläche gefräst wird, wohl aber das Werkstück 'durchgefräst' wird. <br>Geeignetes Material sind z.B. MDF-Platten
-* Fernsteuerung bereit legen
-* Werkzeughöhensensor
+* Fernsteuerung bereit legen und darauf achten, dass diese auch eingesteckt ist
+* Werkzeughöhensensor bereit legen - liegt im Tolo bei den CNC-Werkzeugen in Karton CNC-1
 * 2 Schraubenschlüssel zum öffnen der Überwurfmutter hängen links an der Wand
 * Stufenspannpratzenset liegt links in einem der Sortimentskastenschublade 
 * Pinsel
