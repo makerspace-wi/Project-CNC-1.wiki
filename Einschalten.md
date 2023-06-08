@@ -3,10 +3,10 @@ Allerdings muss der PC zu Beginn des Projektes extra mit dem Einschaltknopf akti
 
 <img src="https://user-images.githubusercontent.com/42463588/234566834-9059488f-83a8-40d6-8d39-b1c80fd6d11a.jpg" width="500px">
 
-Nach dem Einschalten der Steckdosenleiste werden alle notwendigen Komponenten bestromt - der PC muss jedoch noch an seinem Einschaltknopf aktiviert werden. Beim 'booten' wird nach dem Passwort gefragt - dieses ist >**Maker2022**< und nach der Eingabe kann dann auch das Programm Estlcam gestartet werden.
+Nach dem Einschalten der Steckdosenleiste werden alle notwendigen Komponenten bestromt - der PC muss jedoch noch an seinem Einschaltknopf aktiviert werden. Beim 'booten' wird nach dem Passwort gefragt - dieses ist >**Maker2022**<.
 <br><br>
 # Estlcams CNC Controller V11 starten #
-Zwischenzeitlich sollte der Mini-PC hochgefahren sein und den 'Desktop' zeigen.<br>
+Zwischenzeitlich sollte der PC hochgefahren sein und den 'Desktop' zeigen.<br>
   
 <img src="https://user-images.githubusercontent.com/42463588/128076185-05e76ea6-103b-4e6b-ade6-b90337c380f4.JPG" width="200" border = "0" alt="Box_9">
 
