@@ -7,4 +7,7 @@ Nach dem Einschalten der Steckdosenleiste werden alle notwendigen Komponenten be
 <br><br>
 <img src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/add874ef-636c-4f68-85cb-b5dd752acd9a" width="500px">
 <br>
+
+<img src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/d57564a5-3ada-4671-ac2d-e775071b3fdb" width="500px">
+<br>
 ## Bitte unbedingt beachten: Die Frässpindel muss immer zu Beginn ohne Last ca. 10 Minuten bei 6000//min warm laufen!
