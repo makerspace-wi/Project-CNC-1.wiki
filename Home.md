@@ -18,7 +18,7 @@ Welcome to the Project-CNC-1 wiki!
 
 
 <br><br>
-
+<img src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/add874ef-636c-4f68-85cb-b5dd752acd9a" width="500px">
 <br>
 <img src="https://user-images.githubusercontent.com/42463588/234566657-79472ddc-3e9c-4e9c-8ab5-69c81d0d5b22.jpg" width="500px">
 <br>
