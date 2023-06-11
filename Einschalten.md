@@ -1,9 +1,9 @@
-Als Hauptschalter wurde rechts an der Fräse eine schaltbare Steckdosenleiste angebracht. Über diesen Schalter wird die gesamte Fräse und auch der PC ein- und ausgeschaltet.
-Allerdings muss der PC zu Beginn des Projektes mit dem Einschaltknopf extra gestartet werden.
+Als Hauptschalter wurde rechts an der Fräse eine schaltbare Steckdosenleiste angebracht. Über diesen Schalter wird die gesamte Fräse und auch der PC bestromt.
 
 <img src="https://user-images.githubusercontent.com/42463588/234566834-9059488f-83a8-40d6-8d39-b1c80fd6d11a.jpg" width="500px">
 
-Nach dem Einschalten der Steckdosenleiste werden alle notwendigen Komponenten bestromt - der PC muss jedoch noch an seinem Einschaltknopf aktiviert werden. Beim 'booten' wird nach dem Passwort gefragt - dieses ist >**Maker2022**<.
+Nach dem Einschalten der Steckdosenleiste muss noch der PC an seinem Einschaltknopf aktiviert werden. 
+Beim 'booten' wird nach dem Passwort gefragt - dieses ist >**Maker2022**<.
 <br><br>
 # Estlcams CNC Controller V11 starten #
 Zwischenzeitlich sollte der PC hochgefahren sein und den 'Desktop' zeigen.<br>
