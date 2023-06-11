@@ -6,7 +6,7 @@
 * Fernsteuerung bereit legen und darauf achten, dass diese auch eingesteckt ist
 * Werkzeughöhensensor bereit legen - liegt im Tools Locker bei den CNC-Werkzeugen in Karton 'CNC-1'
 * 2 Schraubenschlüssel zum öffnen der Überwurfmutter hängen links an der Wand
-* Stufenspannpratzenset liegt links in einem der Sortimentskastenschublade 
-* Pinsel
+* Stufenspannpratzenset liegt links in einem der Sortimentskastenschublade. Achtung! Entweder die kurzen Gewindestangen nehmen oder die langen weit genug eindrehen, um Berührung mit der Spindel zu vermeiden. 
+* Staubsauger und evtl. Pinsel
 * Überwurfmutter
 * Spannzangenset verschiedenster Durchmesser liegen auf der vorderen Ablage der Fräse
