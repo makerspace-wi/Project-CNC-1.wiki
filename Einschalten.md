@@ -8,7 +8,7 @@ Beim 'booten' wird nach dem Passwort gefragt - dieses ist >**Maker2022**<.
 # Estlcams CNC Controller V11 starten #
 Zwischenzeitlich sollte der PC hochgefahren sein und den 'Desktop' zeigen.<br>
   
-<img src="https://user-images.githubusercontent.com/42463588/128076185-05e76ea6-103b-4e6b-ade6-b90337c380f4.JPG" width="200" border = "0" alt="Box_9">
+<img src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/a93acbed-456d-4f20-8c42-e8e663094b89" width="500px">
 
 Dort dann das Programm &nbsp;<i>CNC Controller V11</i> &nbsp; mit Doppelklick starten - du erhältst folgenden Startbildschirm:
 <br><br>
