@@ -1,6 +1,6 @@
 Als Hauptschalter wurde rechts an der Fräse eine schaltbare Steckdosenleiste angebracht. Über diesen Schalter wird die gesamte Fräse und auch der PC bestromt.
 
-<img src="https://user-images.githubusercontent.com/42463588/234566834-9059488f-83a8-40d6-8d39-b1c80fd6d11a.jpg" width="500px">
+<img src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/2d58f718-0eec-4a58-a065-c1e665cabbe9" width="500px">
 
 Nach dem Einschalten der Steckdosenleiste muss noch der PC an seinem Einschaltknopf aktiviert werden. 
 Beim 'booten' wird nach dem Passwort gefragt - dieses ist >**Maker2022**<.
