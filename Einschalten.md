@@ -19,7 +19,8 @@ Jedes Feld und jede Funktion wird ausführlich erklärt, wenn man den Mauszeiger
 
 <img src="https://user-images.githubusercontent.com/42470750/203062942-5aad268b-3a6c-4efd-95e9-3add23fc373e.jpg" width="600" border = "0" alt="Box_16">
 
-Sollten die roten Kreise am unteren rechten Rand des Fensters erscheinen, wurde das einloggen vergessen (die Steuerung ist aus!!!).<br>
+Sollten die roten Kreise am unteren rechten Rand des Fensters erscheinen, wurde das einloggen vergessen (die Steuerung ist aus!!!).<br><br>
+Ca. 10 Sekunden nach dem Einschalten der Steckdosenleiste sollte im Display eine Flussmenge >500ml/min angezeigt werden. Ist dies erfüllt kann mit dem RFID-Chip eingeloggt werden.
 <img src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/add874ef-636c-4f68-85cb-b5dd752acd9a" width="600px">
 <br>
 <br>
