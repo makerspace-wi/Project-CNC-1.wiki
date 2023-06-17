@@ -21,6 +21,7 @@ Jedes Feld und jede Funktion wird ausführlich erklärt, wenn man den Mauszeiger
 
 Sollten die roten Kreise am unteren rechten Rand des Fensters erscheinen, wurde das einloggen vergessen (die Steuerung ist aus!!!).<br><br>
 Ca. 10 Sekunden nach dem Einschalten der Steckdosenleiste sollte im Display eine Flussmenge >500ml/min angezeigt werden. Ist dies erfüllt kann mit dem RFID-Chip eingeloggt werden.
+<br><br>
 <img src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/add874ef-636c-4f68-85cb-b5dd752acd9a" width="600px">
 <br>
 <br>
