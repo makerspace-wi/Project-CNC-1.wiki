@@ -10,3 +10,4 @@
 * Staubsauger und evtl. Pinsel
 * Überwurfmutter
 * Spannzangenset verschiedenster Durchmesser liegen auf der vorderen Ablage der Fräse
+* geeignenten Fräser bereit halten
