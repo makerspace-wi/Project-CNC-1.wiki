@@ -17,7 +17,7 @@ Welcome to the Project-CNC-1 wiki!
 <br><br>
 - Weiterführende Dokumentation (Quelle: sorotec.de)
   - [Auswahltabelle Schaftfräser](https://webseite.sorotec.de/download/fraesparameter/fraeser_verwendung_schaftfraeser.png)
-  - [Fräsparameter Planfräser - Berechnungen und Praxistipps](https://webseite.sorotec.de/download/fraesparameter/fraeser_verwendung_schaftfraeser.png)
+  - [Fräsparameter Planfräser - Berechnungen und Praxistipps](https://webseite.sorotec.de/download/fraesparameter/schnittwerte_planfraeser.pdf)
   - [Schnittwerte Schaftfräser](https://webseite.sorotec.de/download/fraesparameter/schnittwerte.pdf)
 
 
