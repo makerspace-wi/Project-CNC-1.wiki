@@ -15,6 +15,9 @@ Welcome to the Project-CNC-1 wiki!
 - Ausschalten
 - Nachbereiten
 <br><br>
+- Weiterführende Dokumentation (Quelle: sorotec.de)
+  - [Auswahltabelle Schaftfräser](https://webseite.sorotec.de/service/downloads/fraesparameter/#wpfb-cat-4)
+  - [Fräsparameter Planfräser - Berechnungen und Praxistipps](https://webseite.sorotec.de/download/fraesparameter/fraeser_verwendung_schaftfraeser.png)
 
 
 <br><br>
