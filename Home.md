@@ -1,25 +1,13 @@
-Welcome to the Project-CNC-1 wiki!
+## Welcome to the Project-CNC-1 wiki!
 
-- Hilfreiche Kurzerklärungen von Christian Knüll, dem Erfinder von Estlcam
-  - [ESTLCam Craskurs](https://www.youtube.com/watch?v=od0ZFGGbvX8)
-  - [Manuelle Konturenerkennung](https://www.youtube.com/watch?v=1x3rO7cl8eM)
-  - [Die Hilfefunktionen](https://www.youtube.com/watch?v=3ujPAEB8xeg)
-  - [Punktsammelfunktionen / Automatik / Schnittpunkte und Kreismittelpunkte...](https://www.youtube.com/watch?v=O0xtEga1tz8)
-  - [Auswählen, Gruppieren und Sperren](https://www.youtube.com/watch?v=wan1u1ivtWE)
-  - [Werkzeugliste, Listenanscht](https://www.youtube.com/watch?v=hAuFUJFVQ4M)
-
-- [Vorbereitung](https://github.com/makerspace-wi/Project-CNC-1/wiki/Vorbereitung)
-- [Einschalten](https://github.com/makerspace-wi/Project-CNC-1/wiki/Einschalten)
-- Einrichten
-- Fräsen
-- Ausschalten
-- Nachbereiten
-<br><br>
-- Weiterführende Dokumentation (Quelle: sorotec.de)
-  - [Auswahltabelle Schaftfräser](https://webseite.sorotec.de/download/fraesparameter/fraeser_verwendung_schaftfraeser.png)
-  - [Schnittwerte Schaftfräser](https://webseite.sorotec.de/download/fraesparameter/schnittwerte.pdf)
-  - [Fräsparameter Planfräser - Berechnungen und Praxistipps](https://webseite.sorotec.de/download/fraesparameter/schnittwerte_planfraeser.pdf)
-
+### [Ablauf Einweisung](https://github.com/makerspace-wi/Project-CNC-1/wiki/Einweisung)
+### [Einarbeitung CAM Software](https://github.com/makerspace-wi/Project-CNC-1/wiki/Einarbeitung)
+### [Vorbereitung](https://github.com/makerspace-wi/Project-CNC-1/wiki/Vorbereitung)
+### [Einschalten](https://github.com/makerspace-wi/Project-CNC-1/wiki/Einschalten)
+### [Einrichten]()
+### [Fräsen]()
+### [Ausschalten]()
+### [Nachbereitung]()
 
 
 <br><br>
