@@ -13,8 +13,6 @@
 <br><br>
 <img src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/add874ef-636c-4f68-85cb-b5dd752acd9a" width="500px">
 <br>
-<img src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/eccbaa0b-0de1-46ad-8d1d-32c3131a1db2" width="500px">
-<br>
 <img src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/65f8d079-08fb-409d-955e-3524b603bae8" width="500px">
 <br>
 <img src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/abac809f-b7ae-4ddd-9533-4f55589338de" width="500px">
