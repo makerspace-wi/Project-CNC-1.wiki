@@ -1,7 +1,7 @@
 ## Welcome to the Project-CNC-1 wiki!
 
 ### [Ablauf Einweisung](https://github.com/makerspace-wi/Project-CNC-1/wiki/Einweisung)
-### [Einarbeitung CAM Software](https://github.com/makerspace-wi/Project-CNC-1/wiki/Einarbeitung CAM-Software)
+### [Einarbeitung CAM Software](https://github.com/makerspace-wi/Project-CNC-1/wiki/Einarbeitung-CAM-Software)
 ### [Vorbereitung](https://github.com/makerspace-wi/Project-CNC-1/wiki/Vorbereitung)
 ### [Einschalten](https://github.com/makerspace-wi/Project-CNC-1/wiki/Einschalten)
 ### [Einrichten]()
