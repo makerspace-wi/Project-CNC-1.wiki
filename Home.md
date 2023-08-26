@@ -1,22 +1,229 @@
-## Welcome to the Project-CNC-1 wiki!
+# Project-CNC-1 Wiki 
+<a id="start"></a>
 
-### [Ablauf Einweisung](https://github.com/makerspace-wi/Project-CNC-1/wiki/Einweisung)
-### [Einarbeitung CAM Software](https://github.com/makerspace-wi/Project-CNC-1/wiki/Einarbeitung-CAM%E2%80%90Software)
-### [Vorbereitung](https://github.com/makerspace-wi/Project-CNC-1/wiki/Vorbereitung)
-### [Einschalten](https://github.com/makerspace-wi/Project-CNC-1/wiki/Einschalten)
-### [Einrichten]()
-### [Fräsen]()
-### [Ausschalten]()
-### [Nachbereitung]()
+[Ablauf Einweisung](#ablauf-einweisung)
+
+[Einarbeitung CAM Software](#einarbeitung-cam-software)
+
+[Vorbereitung](#vorbereitung)
+
+[Einschalten](#einschalten)
+
+[Einrichten](#einrichten)
+
+[Fräsen](#fraesen)
+
+[Ausschalten](#ausschalten)
+
+[Nachbereitung](#nachbereitung)
 
 
+<hr>
+
+
+## Ablauf Einweisung <a id="ablauf-einweisung"></a>
+#### 1) Einweisung erfolgt NUR mit konkretem Projekt (Allgemeine Einweisungen sind erfahrungsgemäß nicht sinnvoll)
+
+#### 2) Abfrage Projektdetails & Entscheidung, ob das Projekt sinnvoll an der CNC umsetzbar ist
+
+- mit anderen Maschinen / Werkzeugen einfacher umsetzbar ?
+- max. Abmessungen
+- Geometriebesonderheiten (Rundungen, Hinterschnitte, ...)
+- Zeitfaktor
+- Material (möglichst keine Werkstoffe, die bei der Bearbeitung gekühlt werden müssen)
+- ...
+
+#### 3) Abfrage der Erfahrung bzgl. CAM Programmierung und CNC gesteuerten Maschinen
+
+- KEINE Grundlagen CAM Programmierung vorhanden
+    - Auf verschiedene CAM Tutorials verweisen (dazu gibt es mittlerweile ausreichend Material im Internet - siehe Wiki)
+    - Um Eigeninitiative bitten, um sich in die Grundlagen einzuarbeiten
+- Grundlagen CAM Programmierung vorhanden
+    - Im optimalen Fall wurde bereits was im CAM Programm der Wahl vorbereitet
+    - Gemeinsam die Projektdetails anhand des CAM Programms besprechen
+
+#### 4) CAM Projekt gemeinsam kontrollieren, überarbeiten und simulieren
+
+- Bearbeitungsnullpunkt
+- Bearbeitungsreihenfolge - Bearbeitung von innen nach außen (Konturen i.d.R. zuletzt)
+- Werkzeugwahl
+    - Fräserauswahl (siehe Sorotecdokumente)
+    - Drehzahlen und Vorschubberechnung (hier eher konservativ vorgehen)
+    - ...
+- Simulieren und prüfen auf mögliche Kollisionsgefahren
+- Korrekten Postprozessor einrichten und GCode erzeugen/überprüfen/ simulieren
+
+#### 5) Persönliche Schutzausrüstung (Brille, Ohrenschutz, ...)
+
+#### 6) Maschineneckdaten und -funktion erklären (teilweise schon beim CAM Programmieren)
+
+- max. Abmessungen (Platz für Spannmöglichkeiten beachten)
+- Maschinennullpunkt erklären
+- Einschaltprozess
+    - PC
+    - Steuerung
+    - ...
+- Erklären der Achsen und Verfahrrichtungen samt Handrad
+- Kühlung checken (Kühlmittelstand, ...)
+- Warmlaufphase
+- Einrichtung Rohteil
+    - Opferplatten !
+    - Aufspannung Rohteil
+    - Spannmittelarten und -position (penibel mögliche Kollision vermeiden)
+    - ...
+- Werkzeug-/ Fräserwechsel
+- Einrichtung Bearbeitungsnullpunkt auf/an Rohteil
+- Programm einlesen
+- Absaugung
+- Bearbeitungsstart & Abbruch erklären (Notaus, ...)
+- Programm- und/oder Werkzeugwechsel (falls nötig)
+
+#### 7) Nachbereitung
+
+- Abspannen
+- Aufräumen
+- Auschalten
+- ...
+
+#### 8) Freischaltung erst nachdem zweites Projekt durchgeführt und das selbstständige Arbeiten nachgewiesen wurde ???
+
+[Nach oben](#start)
+
+
+<hr>
+
+
+## Einarbeitung CAM Software <a id="einarbeitung-cam-software"></a>
+
+### Estlcam
+
+- Hilfreiche Kurzerklärungen von Christian Knüll, dem Erfinder von Estlcam
+    
+    - [ESTLCam Craskurs](https://www.youtube.com/watch?v=od0ZFGGbvX8)
+    - [Manuelle Konturenerkennung](https://www.youtube.com/watch?v=1x3rO7cl8eM)
+    - [Die Hilfefunktionen](https://www.youtube.com/watch?v=3ujPAEB8xeg)
+    - [Punktsammelfunktionen / Automatik / Schnittpunkte und Kreismittelpunkte...](https://www.youtube.com/watch?v=O0xtEga1tz8)
+    - [Auswählen, Gruppieren und Sperren](https://www.youtube.com/watch?v=wan1u1ivtWE)
+    - [Werkzeugliste, Listenanscht](https://www.youtube.com/watch?v=hAuFUJFVQ4M)
+
+### Fusion360
+
+- Links ...
+
+
+### Weiterführende Dokumentation
+    
+- [Auswahltabelle Schaftfräser](https://webseite.sorotec.de/download/fraesparameter/fraeser_verwendung_schaftfraeser.png)
+- [Schnittwerte Schaftfräser](https://webseite.sorotec.de/download/fraesparameter/schnittwerte.pdf)
+- [Fräsparameter Planfräser - Berechnungen und Praxistipps](https://webseite.sorotec.de/download/fraesparameter/schnittwerte_planfraeser.pdf)
+
+[Nach oben](#start)
+
+
+<hr>
+
+
+## Vorbereitung <a id="vorbereitung"></a>
+
+- Estlcam Nutzung: Estlcam LPT / Parallelport Adapter an Control Box aufstecken und via USB-Kabel mit dem PC verbinden
+<img width="300" alt="Bildschirmfoto 2023-05-14 um 17 47 12" src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/a097dce2-ab0c-491a-bc1a-db946ccfc959">
+
+- Kühlwasserstand prüfen, sollte über der Markierung sein - evtl. destilliertes Wasser nachfüllen! Vorratsbehälter und handlicher Meßbecher stehen unten rechts von der Fräse vor der Absauge.
+- Opferplatte als Unterlage bereit halten. Die Opferplatte soll verhindern, dass in die Spann-/Grundfläche gefräst wird, wohl aber das Werkstück 'durchgefräst' wird. <br> Geeignetes Material sind z.B. MDF-Platten
+- Fernsteuerung bereit legen und darauf achten, dass diese auch eingesteckt ist
+- Werkzeughöhensensor bereit legen - liegt im Tools Locker bei den CNC-Werkzeugen in Karton 'CNC-1'
+- 2 Schraubenschlüssel zum öffnen der Überwurfmutter hängen links an der Wand
+- Stufenspannpratzenset liegt links in einem der Sortimentskastenschublade. Achtung! Entweder die kurzen Gewindestangen nehmen oder die langen weit genug eindrehen, um Berührung mit der Spindel zu vermeiden. 
+- Staubsauger und evtl. Pinsel
+- Überwurfmutter
+- Spannzangenset verschiedenster Durchmesser liegen auf der vorderen Ablage der Fräse
+- geeignenten Fräser bereit halten
+
+[Nach oben](#start)
+
+
+<hr>
+
+
+## Einschalten <a id="einschalten"></a>
+
+Als Hauptschalter wurde rechts an der Fräse eine schaltbare Steckdosenleiste angebracht. Über diesen Schalter wird die gesamte Fräse und auch der PC bestromt.
+
+<img src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/2d58f718-0eec-4a58-a065-c1e665cabbe9" width="500px">
+
+Nach dem Einschalten der Steckdosenleiste muss noch der PC an seinem Einschaltknopf aktiviert werden. 
+Beim 'booten' wird nach dem Passwort gefragt - dieses ist >**Maker2022**<.
+<br><br>
+# Estlcams CNC Controller V11 starten #
+Zwischenzeitlich sollte der PC hochgefahren sein und den 'Desktop' zeigen.<br>
+  
+<img src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/a93acbed-456d-4f20-8c42-e8e663094b89" width="500px">
+
+Dort dann das Programm &nbsp;<i>CNC Controller V11</i> &nbsp; mit Doppelklick starten - du erhältst folgenden Startbildschirm:
+<br><br>
+<img src="https://user-images.githubusercontent.com/42463588/128328089-174bd2f8-ad21-4cdb-ae79-928e339b2ae2.jpg" width="500px" border = "0" alt="Box_11">
+
+Die X-, Y- und Z-Position des Fräsmotors kann per Fernsteuerung, als auch per Mausklick auf die blauen Richtungspfeile gesteuert werden.<br>
+Jedes Feld und jede Funktion wird ausführlich erklärt, wenn man den Mauszeiger darüber positioniert.
+
+<img src="https://user-images.githubusercontent.com/42470750/203062942-5aad268b-3a6c-4efd-95e9-3add23fc373e.jpg" width="500" border = "0" alt="Box_16">
+
+Sollten die roten Kreise am unteren rechten Rand des Fensters erscheinen, wurde das einloggen vergessen (die Steuerung ist aus!!!).<br><br>
+Ca. 10 Sekunden nach dem Einschalten der Steckdosenleiste sollte im Display eine Flussmenge >500ml/min angezeigt werden. Ist dies erfüllt kann mit dem RFID-Chip eingeloggt werden.
 <br><br>
 <img src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/add874ef-636c-4f68-85cb-b5dd752acd9a" width="500px">
 <br>
-<img src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/65f8d079-08fb-409d-955e-3524b603bae8" width="500px">
 <br>
-<img src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/abac809f-b7ae-4ddd-9533-4f55589338de" width="500px">
+## Bitte unbedingt beachten: Die Frässpindel muss immer zu Beginn ohne Last ca. 10 Minuten bei 6000//min warm laufen!
 
-<img src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/22bf6284-8d74-47d6-9bdb-f44f2b7d4897" width="500px">
-<img src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/a93acbed-456d-4f20-8c42-e8e663094b89" width="500px">
-<img src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/77879faa-7413-4b54-a156-f6a50b2503cb" width="500px">
+[Nach oben](#start)
+
+
+<hr>
+
+
+## Einrichten <a id="einrichten"></a>
+
+tbd
+
+[Nach oben](#start)
+
+
+<hr>
+
+
+## Einrichten <a id="einrichten"></a>
+
+tbd
+
+[Nach oben](#start)
+
+
+<hr>
+
+
+## Fräsen <a id="fraesen"></a>
+
+tbd
+
+[Nach oben](#start)
+
+
+<hr>
+
+
+## Ausschalten <a id="ausschalten"></a>
+
+tbd
+
+[Nach oben](#start)
+
+
+<hr>
+
+
+## Nachbereitung <a id="nachbereitung"></a>
+
+tbd
+
+[Nach oben](#start)
