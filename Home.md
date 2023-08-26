@@ -192,16 +192,6 @@ tbd
 <hr>
 
 
-## <span style="color:aqua">Einrichten</span> <a id="einrichten"></a>
-
-tbd
-
-[Nach oben](#start)
-
-
-<hr>
-
-
 ## <span style="color:aqua">Fräsen</span> <a id="fraesen"></a>
 
 tbd
