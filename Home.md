@@ -1,21 +1,21 @@
 # Project-CNC-1 Wiki 
 <a id="start"></a>
 
-#### [Ablauf Einweisung](#ablauf-einweisung)
+[Ablauf Einweisung](#ablauf-einweisung)
 
-#### [Einarbeitung CAM Software](#einarbeitung-cam-software)
+[Einarbeitung CAM Software](#einarbeitung-cam-software)
 
-#### [Vorbereitung](#vorbereitung)
+[Vorbereitung](#vorbereitung)
 
-#### [Einschalten](#einschalten)
+[Einschalten](#einschalten)
 
-#### [Einrichten](#einrichten)
+[Einrichten](#einrichten)
 
-#### [Fräsen](#fraesen)
+[Fräsen](#fraesen)
 
-#### [Ausschalten](#ausschalten)
+[Ausschalten](#ausschalten)
 
-#### [Nachbereitung](#nachbereitung)
+[Nachbereitung](#nachbereitung)
 
 
 <hr>
