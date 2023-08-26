@@ -1,27 +1,27 @@
 # Project-CNC-1 Wiki 
 <a id="start"></a>
 
-[Ablauf Einweisung](#ablauf-einweisung)
+#### [Ablauf Einweisung](#ablauf-einweisung)
 
-[Einarbeitung CAM Software](#einarbeitung-cam-software)
+#### [Einarbeitung CAM Software](#einarbeitung-cam-software)
 
-[Vorbereitung](#vorbereitung)
+#### [Vorbereitung](#vorbereitung)
 
-[Einschalten](#einschalten)
+#### [Einschalten](#einschalten)
 
-[Einrichten](#einrichten)
+#### [Einrichten](#einrichten)
 
-[Fräsen](#fraesen)
+#### [Fräsen](#fraesen)
 
-[Ausschalten](#ausschalten)
+#### [Ausschalten](#ausschalten)
 
-[Nachbereitung](#nachbereitung)
+#### [Nachbereitung](#nachbereitung)
 
 
 <hr>
 
 
-## Ablauf Einweisung <a id="ablauf-einweisung"></a>
+## <span style="color:aqua">Ablauf Einweisung</span> <a id="ablauf-einweisung"></a>
 #### 1) Einweisung erfolgt NUR mit konkretem Projekt (Allgemeine Einweisungen sind erfahrungsgemäß nicht sinnvoll)
 
 #### 2) Abfrage Projektdetails & Entscheidung, ob das Projekt sinnvoll an der CNC umsetzbar ist
@@ -93,7 +93,7 @@
 <hr>
 
 
-## Einarbeitung CAM Software <a id="einarbeitung-cam-software"></a>
+## <span style="color:aqua">Einarbeitung CAM Software</span> <a id="einarbeitung-cam-software"></a>
 
 ### Estlcam
 
@@ -123,7 +123,7 @@
 <hr>
 
 
-## Vorbereitung <a id="vorbereitung"></a>
+## <span style="color:aqua">Vorbereitung</span> <a id="vorbereitung"></a>
 
 - Estlcam Nutzung: Estlcam LPT / Parallelport Adapter an Control Box aufstecken und via USB-Kabel mit dem PC verbinden
 <img width="300" alt="Bildschirmfoto 2023-05-14 um 17 47 12" src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/a097dce2-ab0c-491a-bc1a-db946ccfc959">
@@ -145,7 +145,7 @@
 <hr>
 
 
-## Einschalten <a id="einschalten"></a>
+## <span style="color:aqua">Einschalten</span> <a id="einschalten"></a>
 
 Als Hauptschalter wurde rechts an der Fräse eine schaltbare Steckdosenleiste angebracht. Über diesen Schalter wird die gesamte Fräse und auch der PC bestromt.
 
@@ -182,7 +182,7 @@ Ca. 10 Sekunden nach dem Einschalten der Steckdosenleiste sollte im Display eine
 <hr>
 
 
-## Einrichten <a id="einrichten"></a>
+## <span style="color:aqua">Einrichten</span> <a id="einrichten"></a>
 
 tbd
 
@@ -192,7 +192,7 @@ tbd
 <hr>
 
 
-## Einrichten <a id="einrichten"></a>
+## <span style="color:aqua">Einrichten</span> <a id="einrichten"></a>
 
 tbd
 
@@ -202,7 +202,7 @@ tbd
 <hr>
 
 
-## Fräsen <a id="fraesen"></a>
+## <span style="color:aqua">Fräsen</span> <a id="fraesen"></a>
 
 tbd
 
@@ -212,7 +212,7 @@ tbd
 <hr>
 
 
-## Ausschalten <a id="ausschalten"></a>
+## <span style="color:aqua">Ausschalten</span> <a id="ausschalten"></a>
 
 tbd
 
@@ -222,7 +222,7 @@ tbd
 <hr>
 
 
-## Nachbereitung <a id="nachbereitung"></a>
+## <span style="color:aqua">Nachbereitung</span> <a id="nachbereitung"></a>
 
 tbd
 
