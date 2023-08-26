@@ -21,7 +21,7 @@
 <hr>
 
 
-## <span style="color:aqua">Ablauf Einweisung</span> <a id="ablauf-einweisung"></a>
+## <span style="color:lightblue">Ablauf Einweisung</span> <a id="ablauf-einweisung"></a>
 #### 1) Einweisung erfolgt NUR mit konkretem Projekt (Allgemeine Einweisungen sind erfahrungsgemäß nicht sinnvoll)
 
 #### 2) Abfrage Projektdetails & Entscheidung, ob das Projekt sinnvoll an der CNC umsetzbar ist
