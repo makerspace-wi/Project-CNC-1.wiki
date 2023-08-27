@@ -192,7 +192,10 @@ Sollten die roten Kreise am unteren rechten Rand des Fensters erscheinen, wurde 
 
 ## <span style="color:aqua">Einrichten</span> <a id="einrichten"></a>
 #### Funktionen Fernsteuerung
-
+Der Steuerknüppel der Fernsteuerung hat folgende Funktionen:
+- hoch/runter Bewegung der Y-Achse nach hinten/vorne - je größer die Auslenkung desto schneller die Achsenbewegung.
+- links/rechts Bewegung der X-Achse nach links/rechts - je größer die Auslenkung desto schneller die Achsenbewegung.
+- Drehung des Knüppels rechts/links Bewegung der Z-Achse nach open/unten - je weiter die Drehung desto schneller die Achsenbewegung.
 
   * Fräsmotor mittels Fernsteuerung, Maus oder Direkteingabe an eine geeignete Position fahren<br><br>
 
