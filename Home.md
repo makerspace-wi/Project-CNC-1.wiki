@@ -198,7 +198,7 @@ Der <b>Joystick</b> der Fernsteuerung hat folgende Funktionen:
 - Drehung des Joysticks nach rechts/links Bewegung der Z-Achse nach open/unten - je weiter die Drehung, desto schneller die Achsenbewegung.
 
 Der <b>Drehgeber</b> bewegt immer die Achse die zuletzt mit dem Joystick verfahren wurde - also automatisch die richtige
-Leuchtender <b>Taster</b> (blau) in der Mitte: Abnullen -> kurz drücken nullt die ausgewählte Achse, lang drücken nullt alle ab
+Leuchtender <b>Taster</b> (blau) in der Mitte: <b>Abnullen</b> -> kurz drücken nullt die ausgewählte Achse, lang drücken nullt alle ab
 #### Programmablauf steuern:
 - Ein Druck auf den mit "S" beschrifteten Knopf startet oder Stopt die Spindel manuell 
 - Ein Druck auf den mit "F" beschrifteten Knopf startet das geladene CNC Programm
@@ -207,7 +207,23 @@ Leuchtender <b>Taster</b> (blau) in der Mitte: Abnullen -> kurz drücken nullt d
 - Drücken bei laufendem Programm einen der beiden Knöpfe pausiert das Programm
 <br><br>
 <img src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/439e3270-6f23-4c2f-b172-b60a9c399b61.jpg" width="500" border = "0" alt="Fernsteuerung"><br><br>
+### Fräser montieren
+Jeder Nutzer der Fräse sollte sich einen eignen Satz (Holz) Fräser anschaffen, vielleicht auch mit jemandem teilen.<br>
+Wir empfehlen einen Satz zweischneidiger Flach-Schaftfräser mit den Durchmessern 3mm, 4mm, 6mm und 8mm - ggf. in 2 Schnittlängen. Vielleicht auch einen Gravierfräser<br>
+Bezugsquelle(n):<br>https://www.sorotec.de/shop/Zerspanungswerkzeuge/sorotec-werkzeuge/2-schneider/Schaftfraeser-HOLZ/
+  
+Fräserauswahl:<br>https://www.sorotec.de/webshop/Datenblaetter/fraeser/fraeser_verwendung_schaftfraeser.png  
+  
+### __HILFE! - Ich habe eine Achse in den Endstop gefahren__ :scream:<br>
+Wenn dies passiert ist - bitte einfach die Ruhe bewahren! Die Software hat sofort alle Bewegungen gesperrt und am unteren Rand des Bildschirms wird auch darauf hingewiesen (in roter Schrift & blinkend). In diesem Fall die 'F11' Taste gedrückt halten und die betroffene Achse manuell aus dem Endstopp fahren - danach ist die Welt wieder in Ordnung.<br><br>
+
 Fräsmotor mittels Fernsteuerung, Maus oder Direkteingabe an eine geeignete Position fahren<br><br>
+- passende Spannzange und Überwurfmutter aus dem Sortiment entnehmen und in den Spindelmotor einsetzen (leicht andrehen) 
+- Fräser tief genug einsetzen und dann mit den beiden Schraubenschlüssel die Überwurfmutter spannen
+- [weitere Fräser Themen (Bezugsquelle und Hilfe für Fräser im Endstop)](../wiki/Fräser-Themen)
+## Spannzangen ##
+![IMG_8818](https://user-images.githubusercontent.com/42463588/129184681-d41899d7-4912-49a2-9a02-be3acaca4dcb.jpg)
+Bestand am 12.08.2021:<br>Spannzangenset für folgende Schaftdurchmesser: 1 x 3mm, 1 x 3,175mm, 2 x 4mm, 1 x 5mm, 2 x 6mm, 1 x 8mm) und 4 Überwurfmuttern
 [Nach oben](#start)
 
 
