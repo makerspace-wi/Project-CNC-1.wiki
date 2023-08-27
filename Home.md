@@ -167,7 +167,7 @@ Gelegentlich kann es sein, dass das Lesegerät den Chip nicht erkennt, dann - un
 <br>
 <img src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/add874ef-636c-4f68-85cb-b5dd752acd9a" width="500px"><br>
 <br>
-Estlcams CNC Controller V11 starten <br>
+#### Estlcams CNC Controller V11 starten <br>
 Zwischenzeitlich sollte der PC hochgefahren sein und den 'Desktop' zeigen.<br>
 <br>
 <img src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/a93acbed-456d-4f20-8c42-e8e663094b89" width="500px"><br><br>
