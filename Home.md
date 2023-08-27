@@ -163,15 +163,16 @@ Als Hauptschalter wurde rechts an der Fräse eine schaltbare Steckdosenleiste an
 Nach dem Einschalten der Steckdosenleiste muss noch der PC an seinem Einschaltknopf aktiviert werden.<br> 
 Beim 'booten' wird nach dem Passwort gefragt - dieses ist >**Maker2022**<<br>
 <br>
-Estlcams CNC Controller V11 starten <br>
-Zwischenzeitlich sollte der PC hochgefahren sein und den 'Desktop' zeigen.<br>
-<br>
+
   
 <img src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/a93acbed-456d-4f20-8c42-e8e663094b89" width="500px"><br><br>
 Ca. 10 Sekunden nach dem Einschalten der Steckdosenleiste sollte im Display eine Flussmenge >500ml/min angezeigt werden.<br>Ist dies erfüllt kann mit dem RFID-Chip eingeloggt werden<br>
 Gelegentlich kann es sein, dass das Lesegerät den Chip nicht erkennt, dann - und nur dann - den kleinen roten RESET-Button drücken und abwarten, biss sich die CNC-1 mit unserem Zugangssystem synchronisiert hat. Danach sollte der Chip ohne Probleme erkannt werden.
 <br>
 <img src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/add874ef-636c-4f68-85cb-b5dd752acd9a" width="500px"><br>
+<br>
+Estlcams CNC Controller V11 starten <br>
+Zwischenzeitlich sollte der PC hochgefahren sein und den 'Desktop' zeigen.<br>
 <br>
 Danach dann das Programm &nbsp;<i>CNC Controller V11</i> &nbsp; mit Doppelklick starten - du erhältst folgenden Startbildschirm:<br>
 <br>
