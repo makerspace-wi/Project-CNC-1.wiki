@@ -195,12 +195,11 @@ Sollten die roten Kreise am unteren rechten Rand des Fensters erscheinen, wurde 
 Der Steuerknüppel der Fernsteuerung hat folgende Funktionen:
 - hoch/runter Bewegung der Y-Achse nach hinten/vorne - je größer die Auslenkung desto schneller die Achsenbewegung.
 - links/rechts Bewegung der X-Achse nach links/rechts - je größer die Auslenkung desto schneller die Achsenbewegung.
-- Drehung des Knüppels rechts/links Bewegung der Z-Achse nach open/unten - je weiter die Drehung desto schneller die Achsenbewegung.
-
-  * Fräsmotor mittels Fernsteuerung, Maus oder Direkteingabe an eine geeignete Position fahren<br><br>
-
-<img src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/439e3270-6f23-4c2f-b172-b60a9c399b61.jpg" width="500" border = "0" alt="Fernsteuerung"><br>
-
+- Drehung des Knüppels nach rechts/links Bewegung der Z-Achse nach open/unten - je weiter die Drehung desto schneller die Achsenbewegung.
+- großes Drehrad dient zur Feineinstellung der zuletzt genutzen Bewegung per Knüppel (+/-)
+<br><br>
+<img src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/439e3270-6f23-4c2f-b172-b60a9c399b61.jpg" width="500" border = "0" alt="Fernsteuerung"><br><br>
+Fräsmotor mittels Fernsteuerung, Maus oder Direkteingabe an eine geeignete Position fahren<br><br>
 [Nach oben](#start)
 
 
