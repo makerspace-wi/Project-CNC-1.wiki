@@ -229,6 +229,9 @@ Bestand im August 2023:<br>Spannzangenset für folgende Schaftdurchmesser: <p st
 <hr>
 
 ## <span style="color:aqua">Fräsen</span> <a id="fraesen"></a>
+### Werkstück einspannen
+
+### .nc Projekt File laden
 
 <img width="600" src="https://github.com/makerspace-wi/Projekt-CNC2-Holzfraese/blob/main/doc/Screenshot%202023-02-24%20172649.png">
 
