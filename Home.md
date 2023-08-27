@@ -224,7 +224,7 @@ Fräsmotor mittels Fernsteuerung, Maus oder Direkteingabe an eine geeignete Posi
 ## Spannzangen ##
 <p style="color:red;">==> Hier Bild unserer verfügbaren Spannzangen</p><br>
 Bestand im August 2023:<br>Spannzangenset für folgende Schaftdurchmesser: <p style="color:red;">==> Spannzangen auflisten</p> und 1 Überwurfmuttern<br>
-
+$${\color{red}Red}$$
 [Nach oben](#start)
 
 <p style="color:red;">I am red</p>
