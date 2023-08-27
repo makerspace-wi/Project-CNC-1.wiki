@@ -222,12 +222,12 @@ Fräsmotor mittels Fernsteuerung, Maus oder Direkteingabe an eine geeignete Posi
 - Fräser tief genug einsetzen und dann mit den beiden Schraubenschlüssel die Überwurfmutter spannen
 - [weitere Fräser Themen (Bezugsquelle und Hilfe für Fräser im Endstop)](../wiki/Fräser-Themen)
 ## Spannzangen ##
-<mark>==> Hier Bild unserer verfügbaren Spannzangen</mark><br>
-Bestand im August 2023:<br>Spannzangenset für folgende Schaftdurchmesser: <mark>==> Spannzangen auflisten</mark> und 1 Überwurfmuttern<br>
+<p style="color:red;">==> Hier Bild unserer verfügbaren Spannzangen</p><br>
+Bestand im August 2023:<br>Spannzangenset für folgende Schaftdurchmesser: <p style="color:red;">==> Spannzangen auflisten</p> und 1 Überwurfmuttern<br>
 
 [Nach oben](#start)
 
-
+<p style="color:red;">I am red</p>
 <hr>
 
 
