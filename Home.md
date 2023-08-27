@@ -192,12 +192,19 @@ Sollten die roten Kreise am unteren rechten Rand des Fensters erscheinen, wurde 
 
 ## <span style="color:aqua">Einrichten</span> <a id="einrichten"></a>
 #### Funktionen Fernsteuerung
-Der <b>Steuerknüppel</b> der Fernsteuerung hat folgende Funktionen:
-- hoch/runter Bewegung der Y-Achse nach hinten/vorne - je größer die Auslenkung desto schneller die Achsenbewegung.
-- links/rechts Bewegung der X-Achse nach links/rechts - je größer die Auslenkung desto schneller die Achsenbewegung.
-- Drehung des Knüppels nach rechts/links Bewegung der Z-Achse nach open/unten - je weiter die Drehung desto schneller die Achsenbewegung.
+Der <b>Joystick</b> der Fernsteuerung hat folgende Funktionen:
+- hoch/runter Bewegung der Y-Achse nach hinten/vorne - je größer die Auslenkung, desto schneller die Achsenbewegung.
+- links/rechts Bewegung der X-Achse nach links/rechts - je größer die Auslenkung, desto schneller die Achsenbewegung.
+- Drehung des Joysticks nach rechts/links Bewegung der Z-Achse nach open/unten - je weiter die Drehung, desto schneller die Achsenbewegung.
 
-Das <b>Drehrad</b> dient zur Feineinstellung der zuletzt genutzen Knüppelbewegung (+/-)
+Der <b>Drehgeber</b> bewegt immer die Achse die zuletzt mit dem Joystick verfahren wurde - also automatisch die richtige
+Leuchtender <b>Taster</b> (blau) in der Mitte: Abnullen -> kurz drücken nullt die ausgewählte Achse, lang drücken nullt alle ab
+#### Programmablauf steuern:
+- Ein Druck auf den mit "S" beschrifteten Knopf startet oder Stopt die Spindel manuell 
+- Ein Druck auf den mit "F" beschrifteten Knopf startet das geladene CNC Programm
+- Durch drehen am "F" Knopf kann die Vorschubgeschwindigkeit von 0 bis 100% angepasst werden
+- Durch drehen am "S" Knopf kann die Spindeldrehzahl von 0 bis 200% variiert werden
+- Drücken bei laufendem Programm einen der beiden Knöpfe pausiert das Programm
 <br><br>
 <img src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/439e3270-6f23-4c2f-b172-b60a9c399b61.jpg" width="500" border = "0" alt="Fernsteuerung"><br><br>
 Fräsmotor mittels Fernsteuerung, Maus oder Direkteingabe an eine geeignete Position fahren<br><br>
