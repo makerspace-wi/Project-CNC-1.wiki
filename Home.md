@@ -108,7 +108,11 @@
 
 ### Fusion360
 
-- Links ...
+- Links
+    - [Fusion360 Tutorials with Lars Christensen](https://www.youtube.com/@cadcamstuff)
+    - [Fusion360 für Holzbastler](https://www.youtube.com/@fusionfurholzbastler1901/featured)
+    - [Fusion360 für Holzbastler - Playlist](https://www.youtube.com/@fusionfurholzbastler1901/playlists)
+    - viele weitere Tutorials unter Google Suche 'Fusion30 Tutorials'
 
 
 ### Weiterführende Dokumentation
