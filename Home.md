@@ -192,7 +192,8 @@ Sollten die roten Kreise am unteren rechten Rand des Fensters erscheinen, wurde 
 
 ## <span style="color:aqua">Einrichten</span> <a id="einrichten"></a>
 
-tbd<br>
+  * Fräsmotor mittels Fernsteuerung, Maus oder Direkteingabe an eine geeignete Position fahren<br><br>
+
 <img src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/439e3270-6f23-4c2f-b172-b60a9c399b61.jpg" width="500" border = "0" alt="Fernsteuerung"><br>
 
 [Nach oben](#start)
