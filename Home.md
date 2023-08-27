@@ -233,9 +233,10 @@ Bestand im August 2023:<br>Spannzangenset für folgende Schaftdurchmesser: ==> S
 Werkstück und Opferplatte werden mit den verfügbaren Spannpratzen (Sortimentkasten) sicher auf der Arbeitsfläche fixiert
 ### Projektachsennullpunkt festlegen
 ### Werkzeuglänge automatisch antasten
-<img width="400" alt="Antasten" src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/7af5458e-dced-41ec-a34c-92eb16ef2a7a.jpg">
+<img width="400" alt="Antasten" src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/7af5458e-dced-41ec-a34c-92eb16ef2a7a.jpg"><br>
 Den beweglichen Abstandssensor (kleine Kupferplatte) mit der roten Buchse verbinden. Den Sensor auf dem Werkstück platzieren, festhalten und den Fräser kurz darüber positionieren.
 Dann über den ESTLCAM Bildschirm den Werkzeuglängenmessbutton anklicken und warten, bis die automatische Messung abgeschlossen ist.<br>
+
 ![image](https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/d34fb7c4-3960-4acf-b6da-11af7f4a7111)
 
 ### .nc Projekt File von USB-Stick laden
