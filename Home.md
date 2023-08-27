@@ -191,6 +191,8 @@ Sollten die roten Kreise am unteren rechten Rand des Fensters erscheinen, wurde 
 
 
 ## <span style="color:aqua">Einrichten</span> <a id="einrichten"></a>
+#### Funktionen Fernsteuerung
+
 
   * Fräsmotor mittels Fernsteuerung, Maus oder Direkteingabe an eine geeignete Position fahren<br><br>
 
