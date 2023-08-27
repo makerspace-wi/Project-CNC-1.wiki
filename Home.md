@@ -236,10 +236,9 @@ Werkstück und Opferplatte werden mit den verfügbaren Spannpratzen (Sortimentka
 <img width="400" alt="Antasten" src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/7af5458e-dced-41ec-a34c-92eb16ef2a7a.jpg"><br>
 Den beweglichen Abstandssensor (kleine Kupferplatte) mit der roten Buchse verbinden. Dann erst mal prüfen, ob die Auslösung funktioniert, indem die Kuperplatte mal kurz an den Fräser gehalten wird. Die Auslösung wird auf dem Bildschirm angezeigt und kann mit F11 wieder gelöscht werden.<br>Den Sensor auf dem Werkstück platzieren, festhalten und den Fräser kurz darüber positionieren.
 Dann über den ESTLCAM Bildschirm den Werkzeuglängenmessbutton anklicken und warten, bis die automatische Messung abgeschlossen ist.<br>
+
+![image](https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/d34fb7c4-3960-4acf-b6da-11af7f4a7111)<br>
 Danach Tastplatte mit Kabel entfernen.
-
-![image](https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/d34fb7c4-3960-4acf-b6da-11af7f4a7111)
-
 ### .nc Projekt File von USB-Stick laden
 <br><br>
 <img width="600" src="https://github.com/makerspace-wi/Projekt-CNC2-Holzfraese/blob/main/doc/Screenshot%202023-02-24%20172649.png">
