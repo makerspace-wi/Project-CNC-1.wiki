@@ -233,10 +233,10 @@ Bestand im August 2023:<br>Spannzangenset für folgende Schaftdurchmesser: ==> S
 Werkstück und Opferplatte werden mit den verfügbaren Spannpratzen (Sortimentkasten) sicher auf der Arbeitsfläche fixiert
 ### Projektachsennullpunkt festlegen
 ### Z-Nullpunkt automatisch antasten
-<img width="600" alt="Antasten" src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/7af5458e-dced-41ec-a34c-92eb16ef2a7a.jpg">
+<img width="400" alt="Antasten" src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/7af5458e-dced-41ec-a34c-92eb16ef2a7a.jpg">
 
 ### .nc Projekt File von USB-Stick laden
-
+<br><br>
 <img width="600" src="https://github.com/makerspace-wi/Projekt-CNC2-Holzfraese/blob/main/doc/Screenshot%202023-02-24%20172649.png">
 
 [Nach oben](#start)
