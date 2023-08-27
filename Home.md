@@ -228,6 +228,11 @@ $${\color{red}Red}$$
 [Nach oben](#start)
 
 <p style="color:red;">I am red</p>
+
+<span style="color:red">
+Text content
+</span>
+
 <hr>
 
 
