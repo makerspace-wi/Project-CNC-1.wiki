@@ -129,7 +129,7 @@
 
 ## <span style="color:aqua">Vorbereitung</span> <a id="vorbereitung"></a>
 Im ToolsLocker Fach "CNC-Zubehör" (Freischaltung erforderlich) befindet sich ein Zubehörbehälter für die CNC-1, bestehend aus: 
-* Auflistung
+* ==> Auflistung einfügen
 
 Bitte immer sicherstellen, dass nach der Arbeit alles - komplett - zurückgestellt wird.
 
@@ -233,6 +233,8 @@ Bestand im August 2023:<br>Spannzangenset für folgende Schaftdurchmesser: ==> S
 Werkstück und Opferplatte werden mit den verfügbaren Spannpratzen (Sortimentkasten) sicher auf der Arbeitsfläche fixiert
 ### Projektachsennullpunkt festlegen
 ### Z-Nullpunkt automatisch antasten
+<img width="600" alt="Antasten" src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/7af5458e-dced-41ec-a34c-92eb16ef2a7a.jpg">
+
 ### .nc Projekt File von USB-Stick laden
 
 <img width="600" src="https://github.com/makerspace-wi/Projekt-CNC2-Holzfraese/blob/main/doc/Screenshot%202023-02-24%20172649.png">
