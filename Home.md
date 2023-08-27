@@ -224,21 +224,14 @@ Fräsmotor mittels Fernsteuerung, Maus oder Direkteingabe an eine geeignete Posi
 ## Spannzangen ##
 <p style="color:red;">==> Hier Bild unserer verfügbaren Spannzangen</p><br>
 Bestand im August 2023:<br>Spannzangenset für folgende Schaftdurchmesser: <p style="color:red;">==> Spannzangen auflisten</p> und 1 Überwurfmuttern<br>
-$${\color{red}Red}$$
+
 [Nach oben](#start)
-
-<p style="color:red;">I am red</p>
-
-<span style="color:red">
-Text content
-</span>
 
 <hr>
 
-
 ## <span style="color:aqua">Fräsen</span> <a id="fraesen"></a>
 
-tbd
+<img width="600" src="https://github.com/makerspace-wi/Projekt-CNC2-Holzfraese/blob/main/doc/Screenshot%202023-02-24%20172649.png">
 
 [Nach oben](#start)
 
