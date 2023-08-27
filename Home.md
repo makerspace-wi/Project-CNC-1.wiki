@@ -162,9 +162,8 @@ Als Hauptschalter wurde rechts an der Fräse eine schaltbare Steckdosenleiste an
 <br>
 Nach dem Einschalten der Steckdosenleiste muss noch der PC an seinem Einschaltknopf aktiviert werden.
 <br> <br>
-
 Ca. 10 Sekunden nach dem Einschalten der Steckdosenleiste sollte im Display eine Flussmenge >500ml/min angezeigt werden.<br>Ist dies erfüllt kann mit dem RFID-Chip eingeloggt werden<br>
-Gelegentlich kann es sein, dass das Lesegerät den Chip nicht erkennt, dann - und nur dann - den kleinen roten RESET-Button drücken und abwarten, biss sich die CNC-1 mit unserem Zugangssystem synchronisiert hat. Danach sollte der Chip ohne Probleme erkannt werden.
+Gelegentlich kann es sein, dass das Lesegerät den Chip nicht erkennt, dann - und nur dann - den kleinen roten RESET-Button drücken und abwarten, bis sich die CNC-1 mit unserem Zugangssystem synchronisiert hat. Danach sollte der Chip ohne Probleme erkannt werden.
 <br>
 <img src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/add874ef-636c-4f68-85cb-b5dd752acd9a" width="500px"><br>
 <br>
