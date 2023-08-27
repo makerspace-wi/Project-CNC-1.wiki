@@ -128,7 +128,7 @@
 
 
 ## <span style="color:aqua">Vorbereitung</span> <a id="vorbereitung"></a>
-Im ToolsLocker Fach "CNC-Zubehör" (Freischaltung erforderlich) befindet sich ein Zubehörbehälter für die CNC2, bestehend aus: 
+Im ToolsLocker Fach "CNC-Zubehör" (Freischaltung erforderlich) befindet sich ein Zubehörbehälter für die CNC-1, bestehend aus: 
 * Auflistung
 
 Bitte immer sicherstellen, dass nach der Arbeit alles - komplett - zurückgestellt wird.
