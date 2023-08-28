@@ -137,9 +137,9 @@ Bitte immer sicherstellen, dass nach der Arbeit alles - komplett - zurückgestel
 - Estlcam Nutzung: Estlcam LPT / Parallelport Adapter an Control Box aufstecken und via USB-Kabel mit dem PC verbinden
 <img width="300" alt="Estlcam Adapter" src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/a097dce2-ab0c-491a-bc1a-db946ccfc959">
 
-- Kühlwasserstand prüfen, sollte über der Markierung sein - evtl. destilliertes Wasser nachfüllen! Vorratsbehälter und handlicher Meßbecher stehen unten rechts von der Fräse vor der Absauge. Bei normalem Kühlwasserfluß blinkt - oben neben dem Kühlwasserbehälter - eine rote Leuchtdiode im Sekundentakt.
+- Kühlwasserstand prüfen, sollte über der Markierung sein - evtl. destilliertes Wasser nachfüllen! Vorratsbehälter und handlicher Meßbecher stehen unten rechts von der Fräse vor der Absauge. Bei normalem Kühlwasserfluß blinkt - oben neben dem Kühlwasserbehälter - eine rote Leuchtdiode ca. 2 x pro Sekunde.
 - Opferplatte als Unterlage bereit halten. Die Opferplatte soll verhindern, dass in die Spann-/Grundfläche gefräst wird, wohl aber das Werkstück 'durchgefräst' wird. <br> Geeignetes Material sind z.B. MDF-Platten
-- Fernsteuerung bereit legen und darauf achten, dass diese auch eingesteckt ist
+- Fernsteuerung bereit legen und darauf achten, dass diese auch am LPT / Parallelport Adapter eingesteckt ist
 - Werkzeughöhensensor bereit legen - liegt im Tools Locker bei den CNC-Werkzeugen in Karton 'CNC-1'
 - 2 Schraubenschlüssel zum öffnen der Überwurfmutter hängen links an der Wand
 - Stufenspannpratzenset liegt links in einem der Sortimentskastenschublade. Achtung! Entweder die kurzen Gewindestangen nehmen oder die langen weit genug eindrehen, um Berührung mit der Spindel zu vermeiden. 
@@ -171,7 +171,7 @@ Gelegentlich kann es sein, dass das Lesegerät den Chip nicht erkennt, dann - un
 Zwischenzeitlich sollte der PC hochgefahren sein und den 'Desktop' zeigen.<br>
 <br>
 <img src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/a93acbed-456d-4f20-8c42-e8e663094b89" width="500px"><br><br>
-Danach dann das Programm &nbsp;<i>CNC Controller V11</i> &nbsp; mit Doppelklick starten - du erhältst folgenden Startbildschirm:<br>
+Das Programm &nbsp;<i>CNC Controller V11</i> &nbsp; mit Doppelklick starten - du erhältst folgenden Startbildschirm:<br>
 <br>
 <img src="https://user-images.githubusercontent.com/42463588/128328089-174bd2f8-ad21-4cdb-ae79-928e339b2ae2.jpg" width="500px" border = "0" alt="Box_11"><br>
 
