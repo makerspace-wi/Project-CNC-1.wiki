@@ -231,7 +231,7 @@ Bestand im August 2023:<br>Spannzangenset für folgende Schaftdurchmesser: ==> S
 
 ## <span style="color:aqua">Fräsen</span> <a id="fraesen"></a>
 ### Werkstück einspannen
-Werkstück und Opferplatte werden mit dem verfügbaren Stufenspannpratzenset (liegt links in einem der Sortimentskastenschublade) sicher auf der Arbeitsfläche fixiert.<br>Achtung! Entweder die kurzen Gewindestangen nehmen oder die langen weit genug eindrehen, um Berührung mit der Spindel zu vermeiden. 
+Werkstück und Opferplatte werden mit dem verfügbaren Stufenspannpratzenset (liegt rechts in einem der Sortimentskastenschublade) sicher auf der Arbeitsfläche fixiert.<br>Achtung! Entweder die kurzen Gewindestangen nehmen oder die langen weit genug eindrehen, um Berührung mit der Spindel/Fräser zu vermeiden. 
 ### Projektachsennullpunkt festlegen
 ### Werkzeuglänge automatisch antasten
 <img width="400" alt="Antasten" src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/7af5458e-dced-41ec-a34c-92eb16ef2a7a.jpg"><br>
