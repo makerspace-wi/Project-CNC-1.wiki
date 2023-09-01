@@ -198,8 +198,8 @@ Der <b>Joystick</b> der Fernsteuerung hat folgende Funktionen:
 - links/rechts: Bewegung der X-Achse nach links/rechts - je größer die Auslenkung, desto schneller die Achsenbewegung.
 - Drehung des Joysticks nach rechts/links: Bewegung der Z-Achse nach open/unten - je weiter die Drehung, desto schneller die Achsenbewegung.
 
-Der <b>Drehgeber</b> bewegt immer die Achse, die zuletzt mit dem Joystick verfahren wurde - also automatisch die richtige
-Leuchtender <b>Taster</b> (blau) in der Mitte: <b>Abnullen</b> -> kurz drücken nullt die ausgewählte Achse, lang drücken nullt alle ab
+Der <b>Drehgeber</b> bewegt immer die Achse, die zuletzt mit dem Joystick verfahren wurde - also automatisch die richtige.
+Leuchtender <b>Taster</b> (blau) in der Mitte: <b>Abnullen</b> -> kurz drücken nullt die ausgewählte Achse, lang drücken nullt alle ab.
 #### Programmablauf steuern:
 - Ein Druck auf den mit "S" beschrifteten Knopf startet oder Stopt die Spindel manuell 
 - Ein Druck auf den mit "F" beschrifteten Knopf startet das geladene CNC Programm
@@ -240,6 +240,11 @@ Dann über den ESTLCAM Bildschirm den Werkzeuglängenmessbutton anklicken und wa
 
 ![image](https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/d34fb7c4-3960-4acf-b6da-11af7f4a7111)<br>
 Danach Tastplatte mit Kabel entfernen.
+
+Im folgenden wird davon ausgegangen, dass
+- das Werkstück als 3D Modell z.b. in Fusion360 oder mit einem 2D-Programm (z.B. LibreCAD oder Inkscape) erstellt und z.B. als Werkstück.dxf gespeichert wurde
+- das .dxf File (z.B. Werkstück.dxf) in Estlcam geöffnet und alle Fräsparameter eingegeben wurden (Fräsergröße, Spindelgeschwindigkeit, Vorschubmaß usw.) 
+- die Estlcam Projektfile z.B. als Werkstück.nc auf USB-Stick oder Rechner gespeichert wurde 
 ### .nc Projekt File von USB-Stick laden
 <br><br>
 <img width="600" src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/f38c48c7-d713-4abf-894e-8fc9261ca2e4">
