@@ -242,7 +242,7 @@ Dann über den ESTLCAM Bildschirm den Werkzeuglängenmessbutton anklicken und wa
 Danach Tastplatte mit Kabel entfernen.
 ### .nc Projekt File von USB-Stick laden
 <br><br>
-<img width="600" src="https://github.com/makerspace-wi/Projekt-CNC2-Holzfraese/blob/main/doc/Screenshot%202023-02-24%20172649.png">
+<img width="600" src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/f38c48c7-d713-4abf-894e-8fc9261ca2e4">
 
 [Nach oben](#start)
 
