@@ -245,7 +245,7 @@ Im folgenden wird davon ausgegangen, dass
 - das Werkstück als 3D Modell z.b. in Fusion360 oder mit einem 2D-Programm (z.B. LibreCAD oder Inkscape) erstellt und z.B. als Werkstück.dxf gespeichert wurde
 - das .dxf File (z.B. Werkstück.dxf) in Estlcam geöffnet und alle Fräsparameter eingegeben wurden (Fräsergröße, Spindelgeschwindigkeit, Vorschubmaß usw.) 
 - die Estlcam Projektfile z.B. als Werkstück.nc auf USB-Stick oder Rechner gespeichert wurde 
-### .nc Projekt File von USB-Stick laden
+### .nc Projekt File von USB-Stick oder lokalem Speicher laden
 <br><br>
 <img width="600" src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/f38c48c7-d713-4abf-894e-8fc9261ca2e4">
 
