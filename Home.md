@@ -163,7 +163,7 @@ Als Hauptschalter wurde rechts an der Fräse eine schaltbare Steckdosenleiste an
 <br>
 Nach dem Einschalten der Steckdosenleiste muss noch der PC an seinem Einschaltknopf aktiviert werden.
 <br> <br>
-Ca. 10 Sekunden nach dem Einschalten der Steckdosenleiste sollte im Display eine Flussmenge >500ml/min angezeigt werden.<br>Ist dies erfüllt kann mit dem RFID-Chip eingeloggt werden<br>
+Ca. 10 Sekunden nach dem Einschalten der Steckdosenleiste sollte im Display eine Flussmenge >500ml/min angezeigt werden.<br>Ist dies erfüllt, kann mit dem RFID-Chip eingeloggt werden<br>
 Gelegentlich kann es sein, dass das Lesegerät den Chip nicht erkennt, dann - und nur dann - den kleinen roten RESET-Button drücken und abwarten, bis sich die CNC-1 mit unserem Zugangssystem synchronisiert hat. Danach sollte der Chip ohne Probleme erkannt werden.
 <br>
 <img src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/add874ef-636c-4f68-85cb-b5dd752acd9a" width="500px"><br>
@@ -176,7 +176,7 @@ Das Programm &nbsp;<i>CNC Controller V11</i> &nbsp; mit Doppelklick starten - du
 <br>
 <img src="https://user-images.githubusercontent.com/42463588/128328089-174bd2f8-ad21-4cdb-ae79-928e339b2ae2.jpg" width="500px" border = "0" alt="Box_11"><br>
 
-Die X-, Y- und Z-Position des Fräsmotors kann per Fernsteuerung, als auch per Mausklick auf die blauen Richtungspfeile gesteuert werden.<br>
+Die X-, Y- und Z-Position des Fräsmotors kann per Fernsteuerung, per Befehl in der Kommandozeile, als auch per Mausklick auf die blauen Richtungspfeile gesteuert werden.<br>
 Jedes Feld und jede Funktion wird ausführlich erklärt, wenn man den Mauszeiger darüber positioniert.<br>
 
 <img src="https://user-images.githubusercontent.com/42470750/203062942-5aad268b-3a6c-4efd-95e9-3add23fc373e.jpg" width="500" border = "0" alt="Box_16"><br>
@@ -194,11 +194,11 @@ Sollten die roten Kreise am unteren rechten Rand des Fensters erscheinen, wurde 
 ## <span style="color:aqua">Einrichten</span> <a id="einrichten"></a>
 #### Funktionen Fernsteuerung
 Der <b>Joystick</b> der Fernsteuerung hat folgende Funktionen:
-- hoch/runter Bewegung der Y-Achse nach hinten/vorne - je größer die Auslenkung, desto schneller die Achsenbewegung.
-- links/rechts Bewegung der X-Achse nach links/rechts - je größer die Auslenkung, desto schneller die Achsenbewegung.
-- Drehung des Joysticks nach rechts/links Bewegung der Z-Achse nach open/unten - je weiter die Drehung, desto schneller die Achsenbewegung.
+- hoch/runter: Bewegung der Y-Achse nach hinten/vorne - je größer die Auslenkung, desto schneller die Achsenbewegung.
+- links/rechts: Bewegung der X-Achse nach links/rechts - je größer die Auslenkung, desto schneller die Achsenbewegung.
+- Drehung des Joysticks nach rechts/links: Bewegung der Z-Achse nach open/unten - je weiter die Drehung, desto schneller die Achsenbewegung.
 
-Der <b>Drehgeber</b> bewegt immer die Achse die zuletzt mit dem Joystick verfahren wurde - also automatisch die richtige
+Der <b>Drehgeber</b> bewegt immer die Achse, die zuletzt mit dem Joystick verfahren wurde - also automatisch die richtige
 Leuchtender <b>Taster</b> (blau) in der Mitte: <b>Abnullen</b> -> kurz drücken nullt die ausgewählte Achse, lang drücken nullt alle ab
 #### Programmablauf steuern:
 - Ein Druck auf den mit "S" beschrifteten Knopf startet oder Stopt die Spindel manuell 
