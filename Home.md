@@ -193,7 +193,7 @@ Sollten die roten Kreise am unteren rechten Rand des Fensters erscheinen, wurde 
 
 
 ## <span style="color:aqua">Einrichten</span> <a id="einrichten"></a>
-#### Funktionen Fernsteuerung
+### Funktionen Fernsteuerung
 Der <b>Joystick</b> der Fernsteuerung hat folgende Funktionen:
 - hoch/runter: Bewegung der Y-Achse nach hinten/vorne - je größer die Auslenkung, desto schneller die Achsenbewegung.
 - links/rechts: Bewegung der X-Achse nach links/rechts - je größer die Auslenkung, desto schneller die Achsenbewegung.
@@ -201,7 +201,8 @@ Der <b>Joystick</b> der Fernsteuerung hat folgende Funktionen:
 
 Der <b>Drehgeber</b> bewegt immer die Achse, die zuletzt mit dem Joystick verfahren wurde - also automatisch die richtige.
 Leuchtender <b>Taster</b> (blau) in der Mitte: <b>Abnullen</b> -> kurz drücken nullt die ausgewählte Achse, lang drücken nullt alle ab.
-#### Programmablauf steuern:
+
+### Programmablauf steuern
 - Ein Druck auf den mit "S" beschrifteten Knopf startet oder Stopt die Spindel manuell 
 - Ein Druck auf den mit "F" beschrifteten Knopf startet das geladene CNC Programm
 - Durch drehen am "F" Knopf kann die Vorschubgeschwindigkeit von 0 bis 100% angepasst werden
@@ -209,6 +210,7 @@ Leuchtender <b>Taster</b> (blau) in der Mitte: <b>Abnullen</b> -> kurz drücken 
 - Drücken bei laufendem Programm einen der beiden Knöpfe pausiert das Programm
 <br><br>
 <img src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/439e3270-6f23-4c2f-b172-b60a9c399b61.jpg" width="500" border = "0" alt="Fernsteuerung"><br><br>
+
 ### Fräser montieren
 Jeder Nutzer der Fräse sollte sich einen eignen Satz (Holz) Fräser anschaffen, vielleicht auch mit jemandem teilen.<br>
 Wir empfehlen einen Satz zweischneidiger Flach-Schaftfräser mit den Durchmessern 3mm, 4mm, 6mm und 8mm - ggf. in 2 Schnittlängen. Vielleicht auch einen Gravierfräser<br>
