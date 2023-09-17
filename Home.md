@@ -265,7 +265,7 @@ Im folgenden wird davon ausgegangen, dass
 - die Estlcam Projektfile z.B. als Werkstück.nc auf USB-Stick oder Rechner gespeichert wurde 
 ### .nc Projekt File von USB-Stick oder lokalem Speicher laden
 <br><br>
-<img width="600" src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/f38c48c7-d713-4abf-894e-8fc9261ca2e4">
+<img width="600" src="images/estlcam_2.jpeg">
 
 [Nach oben](#start)
 
