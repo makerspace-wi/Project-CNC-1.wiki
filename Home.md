@@ -114,7 +114,7 @@
     - [Fusion360 für Holzbastler - Playlist](https://www.youtube.com/@fusionfurholzbastler1901/playlists)
     - [know-how-schmiede](https://www.youtube.com/@knowhowschmiede/featured)
     - [Harald Hartmann](https://www.youtube.com/@HaraldHartmann/videos)
-    - viele weitere Tutorials unter Google Suche [Fusion30 Tutorials](https://www.google.com/search?q=fusion360+tutorials&rlz=1C5CHFA_enDE697DE697&oq=fusion360+tutorials&aqs=chrome..69i57j0i10i512l2j0i10i15i22i30j0i22i30l5.6894j0j7&sourceid=chrome&ie=UTF-8)
+    - viele weitere Tutorials unter Google Suche [Fusion360 Tutorials](https://www.google.com/search?q=fusion360+tutorials&rlz=1C5CHFA_enDE697DE697&oq=fusion360+tutorials&aqs=chrome..69i57j0i10i512l2j0i10i15i22i30j0i22i30l5.6894j0j7&sourceid=chrome&ie=UTF-8)
 
 
 ### Weiterführende Dokumentation
