@@ -222,7 +222,7 @@ Wenn dies passiert ist - bitte einfach die Ruhe bewahren! Die Software hat sofor
 
 - passende Spannzange und Überwurfmutter aus dem Sortiment entnehmen und in den Spindelmotor einsetzen (leicht andrehen) 
 - Fräser tief genug einsetzen und dann mit den beiden Schraubenschlüssel die Überwurfmutter spannen
-## Spannzangen ##
+### Spannzangen
 ==> Hier Bild unserer verfügbaren Spannzangen<br>
 Bestand im August 2023:<br>Spannzangenset für folgende Schaftdurchmesser: ==> Spannzangen auflisten und 1 Überwurfmuttern<br>
 
