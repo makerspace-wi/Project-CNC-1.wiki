@@ -210,7 +210,7 @@ Leuchtender <b>Taster</b> (blau) in der Mitte: <b>Abnullen</b> -> kurz drücken 
 - Durch drehen am "S" Knopf kann die Spindeldrehzahl von 0 bis 200% variiert werden
 - Drücken bei laufendem Programm einen der beiden Knöpfe pausiert das Programm
 <br><br>
-<img src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/439e3270-6f23-4c2f-b172-b60a9c399b61.jpg" width="500" border = "0" alt="Fernsteuerung"><br><br>
+<img src="images/Fernsteuerung.jpeg" width="500" border = "0" alt="Fernsteuerung"><br><br>
 
 ### Fräser montieren
 Jeder Nutzer der Fräse sollte sich einen eignen Satz (Holz) Fräser anschaffen, vielleicht auch mit jemandem teilen.<br>
