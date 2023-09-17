@@ -226,21 +226,35 @@ Wenn dies passiert ist - bitte einfach die Ruhe bewahren! Die Software hat sofor
 ==> Hier Bild unserer verfügbaren Spannzangen<br>
 Bestand im August 2023:<br>Spannzangenset für folgende Schaftdurchmesser: ==> Spannzangen auflisten und 1 Überwurfmuttern<br>
 
-[Nach oben](#start)
-
-<hr>
-
-## <span style="color:aqua">Fräsen</span> <a id="fraesen"></a>
 ### Werkstück einspannen
 Werkstück und Opferplatte werden mit dem verfügbaren Stufenspannpratzenset (liegt rechts in einem der Sortimentskastenschublade) sicher auf der Arbeitsfläche fixiert.<br>Achtung! Entweder die kurzen Gewindestangen nehmen oder die langen weit genug eindrehen, um Berührung mit der Spindel/Fräser zu vermeiden. 
-### Projektachsennullpunkt festlegen
-### Werkzeuglänge automatisch antasten
+### Bearbeitungsnullpunkt festlegen
+####  Z-Koordinate - Werkzeuglänge automatisch antasten
 <img width="400" alt="Antasten" src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/7af5458e-dced-41ec-a34c-92eb16ef2a7a.jpg"><br>
 Den beweglichen Abstandssensor (kleine Kupferplatte) mit der roten Buchse verbinden. Immer zuerst prüfen, ob die Auslösung funktioniert, indem die Kuperplatte kurz an den Fräser gehalten wird. Die Auslösung wird auf dem Bildschirm angezeigt und kann mit F11 wieder gelöscht werden.<br>Den Sensor auf dem Werkstück platzieren, festhalten und den Fräser kurz darüber positionieren.
 Dann über den ESTLCAM Bildschirm den Werkzeuglängenmessbutton anklicken und warten, bis die automatische Messung abgeschlossen ist.<br>
 
 ![image](https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/d34fb7c4-3960-4acf-b6da-11af7f4a7111)<br>
 Danach Tastplatte mit Kabel entfernen.
+
+####  Z-Koordinate - Werkzeuglänge manuell antasten
+??? Bild manuelles Antasten ???????
+
+Den Fräser wenige Millimeter über das Werkstück fahren und ein dünnes Blatt Papier unter dem Fräser auf die Werkstückoberfläche legen. Danach den Fräser Richtung mit <b>geringem Vorschub</b> Richtung Blatt Papier/ Werkstückoberfläche fahren und dabei das Blatt Papier solang leicht hin und her bewegen bis es sich nicht mehr bewegen lässt. Fräser in dieser Position belassen und in der Steuerung die Z-Koordinate auf 0 setzen.
+
+#### X- und Y-Koordinaten
+??? Bild Fräser an Werkstückkante ???
+
+Den Fräser an die vordere linke Ecke (sollte im CAM-Fräsprogramm entsprechend als Berarbeitungsnullpunkte definiert worden sein!) fahren und in der Steuerung die X- und Y- Koordinate auf 0 setzen.
+
+
+[Nach oben](#start)
+
+<hr>
+
+## <span style="color:aqua">Fräsen</span> <a id="fraesen"></a>
+
+
 
 Im folgenden wird davon ausgegangen, dass
 - das Werkstück als 3D Modell z.b. in Fusion360 oder mit einem 2D-Programm (z.B. LibreCAD oder Inkscape) erstellt und gespeichert wurde - z.B. Werkstück.dxf
