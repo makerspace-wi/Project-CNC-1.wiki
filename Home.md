@@ -160,27 +160,27 @@ Bitte immer sicherstellen, dass nach der Arbeit alles - komplett - zurückgestel
 
 Als Hauptschalter wurde rechts an der Fräse eine schaltbare Steckdosenleiste angebracht. Über diesen Schalter wird die gesamte Fräse und auch der PC bestromt.
 
-<img src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/2d58f718-0eec-4a58-a065-c1e665cabbe9" width="500px"><br>
+<img src="images/Hauptschalter.jpeg" width="500px"><br>
 <br>
 Nach dem Einschalten der Steckdosenleiste muss noch der PC an seinem Einschaltknopf aktiviert werden.
 <br> <br>
 Ca. 10 Sekunden nach dem Einschalten der Steckdosenleiste sollte im Display eine Flussmenge >500ml/min angezeigt werden.<br>Ist dies erfüllt, kann mit dem RFID-Chip eingeloggt werden<br>
 Gelegentlich kann es sein, dass das Lesegerät den Chip nicht erkennt, dann - und nur dann - den kleinen roten RESET-Button drücken und abwarten, bis sich die CNC-1 mit unserem Zugangssystem synchronisiert hat. Danach sollte der Chip ohne Probleme erkannt werden.
 <br>
-<img src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/add874ef-636c-4f68-85cb-b5dd752acd9a" width="500px"><br>
+<img src="images/RFID.jpeg" width="500px"><br>
 <br>
 #### Estlcams CNC Controller V11 starten <br>
 Zwischenzeitlich sollte der PC hochgefahren sein und den 'Desktop' zeigen.<br>
 <br>
-<img src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/a93acbed-456d-4f20-8c42-e8e663094b89" width="500px"><br><br>
+<img src="images/desktop-win.png" width="500px"><br><br>
 Das Programm &nbsp;<i>CNC Controller V11</i> &nbsp; mit Doppelklick starten - du erhältst folgenden Startbildschirm:<br>
 <br>
-<img src="https://user-images.githubusercontent.com/42463588/128328089-174bd2f8-ad21-4cdb-ae79-928e339b2ae2.jpg" width="500px" border = "0" alt="Box_11"><br>
+<img src="images/estlcam-3.jpeg" width="500px" border = "0" alt="Box_11"><br>
 
 Die X-, Y- und Z-Position des Fräsmotors kann per Fernsteuerung, per Befehl in der Kommandozeile, als auch per Mausklick auf die blauen Richtungspfeile gesteuert werden.<br>
 Jedes Feld und jede Funktion wird ausführlich erklärt, wenn man den Mauszeiger darüber positioniert.<br>
 
-<img src="https://user-images.githubusercontent.com/42470750/203062942-5aad268b-3a6c-4efd-95e9-3add23fc373e.jpg" width="500" border = "0" alt="Box_16"><br>
+<img src="images/estlcam-4.jpeg" width="500" border = "0" alt="Box_16"><br>
 
 Sollten die roten Kreise am unteren rechten Rand des Fensters erscheinen, wurde das einloggen vergessen (die Steuerung ist aus!!!).<br><br>
 
