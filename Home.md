@@ -184,7 +184,8 @@ Jedes Feld und jede Funktion wird ausführlich erklärt, wenn man den Mauszeiger
 
 Sollten die roten Kreise am unteren rechten Rand des Fensters erscheinen, wurde das einloggen vergessen (die Steuerung ist aus!!!).<br><br>
 
-## Bitte unbedingt beachten: Die Frässpindel muss immer zu Beginn ohne Last ca. 10 Minuten bei 6000 U/min warm laufen!
+## ! Bitte unbedingt beachten !
+## Die Frässpindel muss immer zu Beginn ohne Last ca. 10 Minuten bei 6000 U/min warm laufen!
 
 [Nach oben](#start)
 
