@@ -156,7 +156,7 @@ Bitte immer sicherstellen, dass nach der Arbeit alles - komplett - zurückgestel
 <hr>
 
 
-## <span style="color:red">Einschalten</span> <a id="einschalten"></a>
+## <span style="color:aqua">Einschalten</span> <a id="einschalten"></a>
 
 Als Hauptschalter wurde rechts an der Fräse eine schaltbare Steckdosenleiste angebracht. Über diesen Schalter wird die gesamte Fräse und auch der PC bestromt.
 
