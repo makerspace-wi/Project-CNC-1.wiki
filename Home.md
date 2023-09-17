@@ -233,6 +233,8 @@ Bestand im August 2023:<br>Spannzangenset für folgende Schaftdurchmesser: ==> S
 Werkstück und Opferplatte werden mit dem verfügbaren Stufenspannpratzenset (liegt rechts in einem der Sortimentskastenschublade) sicher auf der Arbeitsfläche fixiert.<br>Achtung! Entweder die kurzen Gewindestangen nehmen oder die langen weit genug eindrehen, um Berührung mit der Spindel/Fräser zu vermeiden. 
 ### Bearbeitungsnullpunkt festlegen
 ####  Z-Koordinate - Werkzeuglänge automatisch antasten
+images/antasten-1.jpeg
+<img width="400" alt="Antasten" src="/images/antasten-1.jpeg"><br>
 <img width="400" alt="Antasten" src="https://github.com/makerspace-wi/Project-CNC-1/assets/42463588/7af5458e-dced-41ec-a34c-92eb16ef2a7a.jpg"><br>
 Den beweglichen Abstandssensor (kleine Kupferplatte) mit der roten Buchse verbinden. Immer zuerst prüfen, ob die Auslösung funktioniert, indem die Kuperplatte kurz an den Fräser gehalten wird. Die Auslösung wird auf dem Bildschirm angezeigt und kann mit F11 wieder gelöscht werden.<br>Den Sensor auf dem Werkstück platzieren, festhalten und den Fräser kurz darüber positionieren.
 Dann über den ESTLCAM Bildschirm den Werkzeuglängenmessbutton anklicken und warten, bis die automatische Messung abgeschlossen ist.<br>
